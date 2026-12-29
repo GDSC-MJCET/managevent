@@ -4,7 +4,7 @@ import { z } from 'zod'
  * Contracts for the Events module (AY-01, AY-02).
  * Request bodies, query strings and response shapes live here so the
  * client can import the same schemas later.
- * TODO: move to shared/contracts/events.ts once the team confirms where `shared/` lives.
+ * Copied to shared/contracts/events.ts. Change both together.
  */
 
 export const EVENT_STATUSES = ['draft', 'open', 'live', 'ended'] as const

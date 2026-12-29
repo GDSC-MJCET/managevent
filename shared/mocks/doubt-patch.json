@@ -1,0 +1,24 @@
+{
+  "method": "PATCH",
+  "path": "/api/doubts/:id",
+  "request": {
+    "pinned": true
+  },
+  "response": {
+    "ok": true,
+    "data": {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "event_id": "00000000-0000-4000-8000-000000000001",
+      "text": "What is Docker?",
+      "status": "open",
+      "answer": null,
+      "pinned": true,
+      "votes": 0,
+      "created_at": "2027-01-15T10:30:00.000Z",
+      "has_voted": false,
+      "is_mine": false,
+      "author_name": "Demo student"
+    },
+    "error": null
+  }
+}

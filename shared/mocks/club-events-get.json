@@ -1,0 +1,34 @@
+{
+  "method": "GET",
+  "path": "/api/clubs/:id/events",
+  "request": null,
+  "response": {
+    "ok": true,
+    "data": {
+      "items": [
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "club": {
+            "id": "00000000-0000-4000-8000-000000000002",
+            "name": "GDSC MJCET",
+            "logo_url": null
+          },
+          "title": "Intro to Docker",
+          "banner_url": null,
+          "venue": "Seminar Hall",
+          "starts_at": "2027-01-15T10:00:00.000Z",
+          "ends_at": "2027-01-15T12:00:00.000Z",
+          "status": "open",
+          "is_paid": false,
+          "price": null,
+          "capacity": 80,
+          "seats_left": 80
+        }
+      ],
+      "page": 1,
+      "limit": 20,
+      "total": 1
+    },
+    "error": null
+  }
+}

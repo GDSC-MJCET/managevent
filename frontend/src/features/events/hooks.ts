@@ -17,6 +17,14 @@ export function useEvent(id: string | undefined) {
     enabled: Boolean(id),
   })
 }
+export function useSpeakers(eventId: string) {
+  return useQuery({
+    queryKey: ['speakers', eventId],
+    queryFn: () => api.listSpeakers(eventId),
+    retry: false,
+  })
+}
+
 export function useFeedClubs() {
   return useQuery({ queryKey: ['events', 'clubs'], queryFn: api.listFeedClubs })
 }

@@ -16,46 +16,47 @@ import {
   listEvents,
   updateEvent,
 } from './events.service.js'
-import { getRequiredUser, getUser, optionalUser, requireUser } from './guards.js'
+import { requireAuth } from '../../middleware/auth.js'
+import { currentUser, optionalAuth } from './auth.js'
 import { ok, parse } from './http.js'
 
 /** Mounted at /api in app.ts. Express 5 forwards async errors to errorHandler. */
 export const eventsRouter = Router()
 
-eventsRouter.post('/events', requireUser, async (req, res) => {
+eventsRouter.post('/events', requireAuth, async (req, res) => {
   const body = parse(createEventBody, req.body)
-  res.status(201).json(ok(await createEvent(getRequiredUser(res), body)))
+  res.status(201).json(ok(await createEvent(currentUser(req), body)))
 })
 
-eventsRouter.get('/events', optionalUser, async (req, res) => {
+eventsRouter.get('/events', optionalAuth, async (req, res) => {
   const query = parse(listEventsQuery, req.query)
   res.json(ok(await listEvents(query)))
 })
 
-eventsRouter.get('/events/:id', optionalUser, async (req, res) => {
+eventsRouter.get('/events/:id', optionalAuth, async (req, res) => {
   const { id } = parse(idParams, req.params)
-  res.json(ok(await getEvent(id, getUser(res))))
+  res.json(ok(await getEvent(id, req.user ?? null)))
 })
 
-eventsRouter.patch('/events/:id', requireUser, async (req, res) => {
+eventsRouter.patch('/events/:id', requireAuth, async (req, res) => {
   const { id } = parse(idParams, req.params)
   const body = parse(updateEventBody, req.body)
-  res.json(ok(await updateEvent(id, getRequiredUser(res), body)))
+  res.json(ok(await updateEvent(id, currentUser(req), body)))
 })
 
-eventsRouter.delete('/events/:id', requireUser, async (req, res) => {
+eventsRouter.delete('/events/:id', requireAuth, async (req, res) => {
   const { id } = parse(idParams, req.params)
-  res.json(ok(await deleteEvent(id, getRequiredUser(res))))
+  res.json(ok(await deleteEvent(id, currentUser(req))))
 })
 
-eventsRouter.patch('/events/:id/status', requireUser, async (req, res) => {
+eventsRouter.patch('/events/:id/status', requireAuth, async (req, res) => {
   const { id } = parse(idParams, req.params)
   const { status } = parse(changeStatusBody, req.body)
-  res.json(ok(await changeStatus(id, getRequiredUser(res), status)))
+  res.json(ok(await changeStatus(id, currentUser(req), status)))
 })
 
-eventsRouter.get('/clubs/:id/events', optionalUser, async (req, res) => {
+eventsRouter.get('/clubs/:id/events', optionalAuth, async (req, res) => {
   const { id } = parse(idParams, req.params)
   const query = parse(listClubEventsQuery, req.query)
-  res.json(ok(await listClubEvents(id, getUser(res), query)))
+  res.json(ok(await listClubEvents(id, req.user ?? null, query)))
 })

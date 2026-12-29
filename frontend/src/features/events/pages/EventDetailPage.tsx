@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
+import { SpeakersPreview } from '../components/SpeakersPreview'
 import { formatDateTime, formatPrice } from '../format'
 import { useEvent } from '../hooks'
 import type { EventDetailData } from '../types'
@@ -96,6 +97,8 @@ export function EventDetailPage() {
 
       <h2 className="mt-8 text-lg font-bold text-slate-900">About this event</h2>
       <p className="mt-2 whitespace-pre-line text-slate-700">{event.description}</p>
+
+      <SpeakersPreview eventId={event.id} />
 
       <div className="mt-8">
         <RsvpAction event={event} />

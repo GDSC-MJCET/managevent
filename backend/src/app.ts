@@ -5,6 +5,15 @@ import { prisma } from './db/index.js'
 import { errorHandler, notFoundHandler } from './lib/errors.js'
 import { eventsModuleRouter } from './modules/events/index.js'
 
+import { attendeeOpsRouter } from './modules/attendee-ops/router.js'
+import { authRsvpRouter } from './modules/auth-rsvp/router.js'
+import { setRsvpTransitionService } from './modules/attendee-ops/services/rsvpTransitionProvider.js'
+import { rsvpService } from './modules/auth-rsvp/services/rsvpService.js'
+
+// AL-05/AL-07: Ali's RSVP engine is registered so Anas's attendee-ops
+// endpoints can call rsvpService.transition() at runtime (BR-R10).
+setRsvpTransitionService(rsvpService)
+
 export const app = express()
 
 app.disable('x-powered-by')
@@ -42,6 +51,8 @@ app.get('/api/health', async (_req, res) => {
   }
 })
 
+app.use('/api', authRsvpRouter)
+app.use('/api', attendeeOpsRouter)
 app.use('/api', eventsModuleRouter)
 
 app.use(notFoundHandler)

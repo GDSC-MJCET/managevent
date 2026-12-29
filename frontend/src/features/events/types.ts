@@ -32,6 +32,16 @@ export interface EventDetailData extends EventCardData {
   is_owner: boolean
 }
 
+/** Fields from the speakers table (README section 5). Owned by Ayub (AB-06). */
+export interface Speaker {
+  id: string
+  name: string
+  bio: string | null
+  photo_url: string | null
+  topic: string | null
+  position: number
+}
+
 export interface Page<T> {
   items: T[]
   page: number

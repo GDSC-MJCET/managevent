@@ -1,7 +1,7 @@
 import type { Prisma } from '@prisma/client'
 import { prisma } from '../../db/index.js'
 import { ApiError } from '../../lib/errors.js'
-import type { AuthUser } from './guards.js'
+import type { AuthUser } from '../../middleware/auth.js'
 import {
   PUBLIC_EVENT_STATUSES,
   type CreateEventBody,

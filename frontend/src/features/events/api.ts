@@ -9,6 +9,7 @@ import type {
   EventStatus,
   ListEventsParams,
   Page,
+  Speaker,
 } from './types'
 
 /**
@@ -214,6 +215,18 @@ export async function uploadFile(file: File): Promise<string> {
   form.append('file', file)
   const { url } = await request<{ id: string; url: string }>('/uploads', 'POST', form)
   return url
+}
+
+/**
+ * Ayub's GET /api/events/:id/speakers (AB-06) is not built yet, so this assumes
+ * data is an array of speakers. Confirm the shape with him.
+ */
+export async function listSpeakers(eventId: string): Promise<Speaker[]> {
+  if (!USE_MOCK) return request(`/events/${encodeURIComponent(eventId)}/speakers`)
+  await wait(200)
+  return [
+    { id: 'speaker-1', name: 'Demo Speaker', bio: null, photo_url: null, topic: 'Sample topic', position: 0 },
+  ]
 }
 
 const mockDoubts: Doubt[] = []

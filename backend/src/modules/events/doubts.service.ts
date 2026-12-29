@@ -10,7 +10,7 @@ import type {
 import { decideDoubtAccess } from './doubts.rules.js'
 import { doubtInclude, toBroadcast, toView } from './doubts.serializer.js'
 import type { Page } from './events.contracts.js'
-import type { AuthUser } from './guards.js'
+import type { AuthUser } from '../../middleware/auth.js'
 import { emitDoubtEvent } from './realtime.js'
 
 /**
