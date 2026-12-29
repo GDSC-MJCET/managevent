@@ -1,0 +1,24 @@
+{
+  "request": {
+    "title": "Build With AI Starter Repo",
+    "description": "Hands-on Gemini API starter notebook and setup instructions from the workshop.",
+    "github_url": "https://github.com/GDSC-MJCET/build-with-ai-starter",
+    "url": "https://gdsc-mjcet.dev/workshops/build-with-ai/slides",
+    "position": 0
+  },
+  "response": {
+    "ok": true,
+    "data": {
+      "link": {
+        "id": "88888888-8888-4888-8888-888888888881",
+        "event_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "title": "Build With AI Starter Repo",
+        "description": "Hands-on Gemini API starter notebook and setup instructions from the workshop.",
+        "github_url": "https://github.com/GDSC-MJCET/build-with-ai-starter",
+        "url": "https://gdsc-mjcet.dev/workshops/build-with-ai/slides",
+        "position": 0
+      }
+    },
+    "error": null
+  }
+}

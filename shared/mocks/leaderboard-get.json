@@ -1,0 +1,56 @@
+{
+  "note": "Temporary placeholder for Amar AM-05 GET /api/events/:id/leaderboard (BR-P3 ties share rank).",
+  "response": {
+    "ok": true,
+    "data": {
+      "items": [
+        {
+          "rank": 1,
+          "user_id": "33333333-3333-4333-8333-333333333331",
+          "name": "Amina Fatima",
+          "quiz_points": 240,
+          "manual_points": 30,
+          "total_points": 270,
+          "last_answer_at": "2026-11-16T15:12:04.000Z"
+        },
+        {
+          "rank": 2,
+          "user_id": "33333333-3333-4333-8333-333333333332",
+          "name": "Zaid Ahmed",
+          "quiz_points": 220,
+          "manual_points": 20,
+          "total_points": 240,
+          "last_answer_at": "2026-11-16T15:10:42.000Z"
+        },
+        {
+          "rank": 2,
+          "user_id": "33333333-3333-4333-8333-333333333333",
+          "name": "Sara Khan",
+          "quiz_points": 240,
+          "manual_points": 0,
+          "total_points": 240,
+          "last_answer_at": "2026-11-16T15:11:19.000Z"
+        },
+        {
+          "rank": 4,
+          "user_id": "33333333-3333-4333-8333-333333333334",
+          "name": "Bilal Siddiqui",
+          "quiz_points": 185,
+          "manual_points": 10,
+          "total_points": 195,
+          "last_answer_at": "2026-11-16T15:14:55.000Z"
+        },
+        {
+          "rank": 5,
+          "user_id": "33333333-3333-4333-8333-333333333335",
+          "name": "Hiba Mirza",
+          "quiz_points": 160,
+          "manual_points": 0,
+          "total_points": 160,
+          "last_answer_at": "2026-11-16T15:15:30.000Z"
+        }
+      ]
+    },
+    "error": null
+  }
+}

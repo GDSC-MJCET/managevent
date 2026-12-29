@@ -1,0 +1,14 @@
+{
+  "request": {
+    "published": true
+  },
+  "response": {
+    "ok": true,
+    "data": {
+      "event_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "published": true,
+      "published_at": "2026-11-17T10:00:00.000Z"
+    },
+    "error": null
+  }
+}
