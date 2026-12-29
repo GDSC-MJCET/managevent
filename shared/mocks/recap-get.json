@@ -1,0 +1,82 @@
+{
+  "response": {
+    "ok": true,
+    "data": {
+      "event": {
+        "id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "title": "Build With AI Workshop 2026",
+        "description": "A hands-on MJCET session covering Gemini APIs, RAG workflows, and live prototyping.",
+        "banner_url": "https://res.cloudinary.com/managevent/image/upload/v1/banners/build-with-ai.jpg",
+        "venue": "Ghulam Ahmed Auditorium",
+        "starts_at": "2026-11-16T09:30:00.000Z",
+        "ends_at": "2026-11-16T16:30:00.000Z",
+        "status": "ended",
+        "club": {
+          "id": "cccccccc-cccc-4ccc-8ccc-cccccccccccc",
+          "name": "GDSC MJCET",
+          "logo_url": "https://res.cloudinary.com/managevent/image/upload/v1/logos/gdsc-mjcet.png"
+        }
+      },
+      "recap": {
+        "published": true,
+        "published_at": "2026-11-17T10:00:00.000Z"
+      },
+      "gallery": [
+        {
+          "id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb1",
+          "event_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "file_url": "https://res.cloudinary.com/managevent/image/upload/v1/gallery/keynote.jpg",
+          "caption": "Opening keynote",
+          "position": 0
+        },
+        {
+          "id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb2",
+          "event_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "file_url": "https://res.cloudinary.com/managevent/image/upload/v1/gallery/teams.jpg",
+          "caption": "Teams building prototypes",
+          "position": 1
+        }
+      ],
+      "links": [
+        {
+          "id": "88888888-8888-4888-8888-888888888881",
+          "event_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "title": "Build With AI Starter Repo",
+          "description": "Hands-on Gemini API starter notebook and setup guide.",
+          "github_url": "https://github.com/GDSC-MJCET/build-with-ai-starter",
+          "url": "https://gdsc-mjcet.dev/workshops/build-with-ai/slides",
+          "position": 0
+        }
+      ],
+      "speakers": [
+        {
+          "id": "99999999-9999-4999-8999-999999999991",
+          "name": "Riya Deshmukh",
+          "bio": "ML Engineer working on applied generative AI.",
+          "photo_url": "https://res.cloudinary.com/managevent/image/upload/v1/speakers/riya.jpg",
+          "topic": "Practical Evaluation for LLM Apps",
+          "links": {
+            "github": "https://github.com/riyadeshmukh",
+            "linkedin": "https://linkedin.com/in/riyadeshmukh"
+          },
+          "position": 0
+        }
+      ],
+      "leaderboard": {
+        "source": "mock",
+        "items": [
+          {
+            "rank": 1,
+            "user_id": "33333333-3333-4333-8333-333333333331",
+            "name": "Amina Fatima",
+            "quiz_points": 240,
+            "manual_points": 30,
+            "total_points": 270,
+            "last_answer_at": "2026-11-16T15:12:04.000Z"
+          }
+        ]
+      }
+    },
+    "error": null
+  }
+}

@@ -6,6 +6,7 @@ import { errorHandler, notFoundHandler } from './lib/errors.js'
 
 import { attendeeOpsRouter } from './modules/attendee-ops/router.js'
 import { authRsvpRouter } from './modules/auth-rsvp/router.js'
+import { recapRouter } from './modules/recap/router.js'
 import { setRsvpTransitionService } from './modules/attendee-ops/services/rsvpTransitionProvider.js'
 import { rsvpService } from './modules/auth-rsvp/services/rsvpService.js'
 
@@ -52,6 +53,7 @@ app.get('/api/health', async (_req, res) => {
 
 app.use('/api', authRsvpRouter)
 app.use('/api', attendeeOpsRouter)
+app.use('/api', recapRouter)
 
 app.use(notFoundHandler)
 app.use(errorHandler)

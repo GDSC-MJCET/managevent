@@ -1,0 +1,10 @@
+{
+  "response": {
+    "ok": true,
+    "data": {
+      "deleted": true,
+      "id": "88888888-8888-4888-8888-888888888881"
+    },
+    "error": null
+  }
+}
